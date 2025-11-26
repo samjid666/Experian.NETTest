@@ -1,0 +1,378 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="99321d98-4df7-4111-841b-42966f15de1b" name="LENOVO@SAMJID 2025-11-26 20:24:52" runUser="SAMJID\LENOVO" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2025-11-26T20:24:52.1514284+05:30" queuing="2025-11-26T20:24:52.1514289+05:30" start="2025-11-26T20:24:47.9632740+05:30" finish="2025-11-26T20:24:52.3649223+05:30" />
+  <TestSettings name="default" id="680a551e-97d9-491c-b20b-33342505633f">
+    <Deployment runDeploymentRoot="LENOVO_SAMJID_2025-11-26_20_24_52" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="eee5b43a-06dc-43f5-bc68-8cfe673e8fff" testId="2d6ef797-4006-35e9-bda2-b9759c839199" testName="NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecords_EmptyName_ReturnsBadRequest" computerName="SAMJID" duration="00:00:01.2291851" startTime="2025-11-26T20:24:51.3087522+05:30" endTime="2025-11-26T20:24:51.3088115+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="eee5b43a-06dc-43f5-bc68-8cfe673e8fff" />
+    <UnitTestResult executionId="05214ba9-8ffb-4b2d-b1ab-8264d94fc731" testId="6cf21cc2-de0e-8d5d-e418-56a2caf644b7" testName="NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecords_WithMissingApiKey_ReturnsUnauthorized" computerName="SAMJID" duration="00:00:00.0007724" startTime="2025-11-26T20:24:52.0321351+05:30" endTime="2025-11-26T20:24:52.0321352+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="05214ba9-8ffb-4b2d-b1ab-8264d94fc731" />
+    <UnitTestResult executionId="3c10d638-fe5e-426b-91c2-e206f048bb8a" testId="7665ebd4-03da-8d31-911d-e962a7127bee" testName="NftApi.Tests.Services.FileProcessingServiceTests.ProcessPeopleFileAsync_EmptyFile_WithValidApiKey_ReturnsZeroRecords" computerName="SAMJID" duration="00:00:00.0012097" startTime="2025-11-26T20:24:51.9532068+05:30" endTime="2025-11-26T20:24:51.9532072+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3c10d638-fe5e-426b-91c2-e206f048bb8a" />
+    <UnitTestResult executionId="42910334-71e0-482c-90f4-d09d94d426ba" testId="23110be9-0648-8b30-e045-08ae61432204" testName="NftApi.Tests.Services.FileProcessingServiceTests.ProcessFinancialRecordsFileAsync_PersonNotFound_WithValidApiKey_ReturnsFailedRecord" computerName="SAMJID" duration="00:00:00.0294184" startTime="2025-11-26T20:24:51.8578852+05:30" endTime="2025-11-26T20:24:51.8578855+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="42910334-71e0-482c-90f4-d09d94d426ba">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Single() Failure: The collection contained 2 items&#xD;
+Collection: ["Row 2: No matching person found for Nonexistent Pe"···, "Person 'Nonexistent Person' not found"]</Message>
+          <StackTrace>   at NftApi.Tests.Services.FileProcessingServiceTests.ProcessFinancialRecordsFileAsync_PersonNotFound_WithValidApiKey_ReturnsFailedRecord() in C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\Services\FileProcessingServiceTests.cs:line 118&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="9b91d865-d317-4a04-80f1-2c0c9e1571f9" testId="5784ea11-7feb-9b56-987f-bd2dfc0bfc46" testName="NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecords_MultipleValidApiKeys_WorksWithAnyValidKey" computerName="SAMJID" duration="00:00:00.0213319" startTime="2025-11-26T20:24:52.0566188+05:30" endTime="2025-11-26T20:24:52.0566192+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9b91d865-d317-4a04-80f1-2c0c9e1571f9" />
+    <UnitTestResult executionId="3e013d44-c914-4fa9-9ac8-c5e0918e3b1d" testId="002ab18f-bd63-567e-18d3-2915fbad8db9" testName="NftApi.Tests.Services.FileProcessingServiceTests.ProcessFinancialRecordsFileAsync_ValidCsv_WithValidApiKey_ReturnsSuccessResult" computerName="SAMJID" duration="00:00:00.0094258" startTime="2025-11-26T20:24:51.9554080+05:30" endTime="2025-11-26T20:24:51.9554082+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3e013d44-c914-4fa9-9ac8-c5e0918e3b1d" />
+    <UnitTestResult executionId="9b0747d7-60db-4769-8a9a-e72e47b167de" testId="8530dead-ebf0-5964-b67d-6b393ed4cfab" testName="NftApi.Tests.Services.FileProcessingServiceTests.ProcessFinancialRecordsFileAsync_ValidCsv_ReturnsSuccessResult" computerName="SAMJID" duration="00:00:00.1075291" startTime="2025-11-26T20:24:51.7763221+05:30" endTime="2025-11-26T20:24:51.7763224+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9b0747d7-60db-4769-8a9a-e72e47b167de" />
+    <UnitTestResult executionId="f2eab8cc-8714-43f7-af18-54480b0df9ad" testId="9754441a-2ab0-adfe-99d6-20442c2a1e42" testName="NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecords_ValidName_ReturnsOpenRecords" computerName="SAMJID" duration="00:00:00.0024781" startTime="2025-11-26T20:24:52.0356243+05:30" endTime="2025-11-26T20:24:52.0356244+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f2eab8cc-8714-43f7-af18-54480b0df9ad">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.NotNull() Failure: Value is null</Message>
+          <StackTrace>   at NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecords_ValidName_ReturnsOpenRecords() in C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\Controllers\SearchControllerTests.cs:line 273&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="6b5b9178-c308-41ac-8790-1c5996e58af9" testId="aaeb3257-ff91-9c39-37fd-37d3156ee5d8" testName="NftApi.Tests.Services.FileProcessingServiceTests.ProcessPeopleFileAsync_InvalidCsv_ReturnsErrorResult" computerName="SAMJID" duration="00:00:00.0033674" startTime="2025-11-26T20:24:51.9552252+05:30" endTime="2025-11-26T20:24:51.9552253+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6b5b9178-c308-41ac-8790-1c5996e58af9" />
+    <UnitTestResult executionId="85cdda85-eb16-42b8-aac3-59352d1235a7" testId="4b402dfa-bc0e-8749-7e4d-4e2f4ecc03cf" testName="NftApi.Tests.Services.FileProcessingServiceTests.ProcessPeopleFileAsync_ValidCsv_WithValidApiKey_ReturnsSuccessResult" computerName="SAMJID" duration="00:00:00.0039187" startTime="2025-11-26T20:24:51.9547379+05:30" endTime="2025-11-26T20:24:51.9547382+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="85cdda85-eb16-42b8-aac3-59352d1235a7" />
+    <UnitTestResult executionId="c1b48fc5-999f-437a-a0b9-e4367d2b6369" testId="ca2e23ac-285b-015b-a9f7-f0473bd3ff69" testName="NftApi.Tests.Integration.FileUploadIntegrationTests.UploadPeopleFile_Integration_WithInvalidApiKey_ReturnsUnauthorized" computerName="SAMJID" duration="00:00:00.0395138" startTime="2025-11-26T20:24:51.7797363+05:30" endTime="2025-11-26T20:24:51.7797364+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c1b48fc5-999f-437a-a0b9-e4367d2b6369" />
+    <UnitTestResult executionId="2ec1b20a-ef09-40c9-839b-3d634c9e3a5d" testId="c36e2b06-7297-0aea-83a7-feb098896f00" testName="NftApi.Tests.Services.FileProcessingServiceTests.ProcessPeopleFileAsync_MultipleRecords_WithValidApiKey_ReturnsCorrectCounts" computerName="SAMJID" duration="00:00:00.0045335" startTime="2025-11-26T20:24:51.9536282+05:30" endTime="2025-11-26T20:24:51.9536283+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2ec1b20a-ef09-40c9-839b-3d634c9e3a5d" />
+    <UnitTestResult executionId="9506c54d-3841-4645-95b6-c73fd9ee0950" testId="0c75ecf7-d2ae-dd01-6d52-a17e52cb4b33" testName="NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecords_WithInvalidApiKey_ReturnsUnauthorized" computerName="SAMJID" duration="00:00:00.0009329" startTime="2025-11-26T20:24:52.0301556+05:30" endTime="2025-11-26T20:24:52.0301557+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9506c54d-3841-4645-95b6-c73fd9ee0950" />
+    <UnitTestResult executionId="5a0c0c45-674a-4521-915c-f0fdd99fbaaf" testId="0699c031-42e0-2dcb-27f4-27498e5cde95" testName="NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecords_ValidApiKeyButNoData_ReturnsEmptyList" computerName="SAMJID" duration="00:00:00.0020958" startTime="2025-11-26T20:24:52.0285568+05:30" endTime="2025-11-26T20:24:52.0285569+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5a0c0c45-674a-4521-915c-f0fdd99fbaaf">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.IsType() Failure: Value is not the exact type&#xD;
+Expected: typeof(Microsoft.AspNetCore.Mvc.OkObjectResult)&#xD;
+Actual:   typeof(Microsoft.AspNetCore.Mvc.BadRequestObjectResult)</Message>
+          <StackTrace>   at NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecords_ValidApiKeyButNoData_ReturnsEmptyList() in C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\Controllers\SearchControllerTests.cs:line 386&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="9aee1afa-22d2-4f80-a93b-98c5cb5e3e66" testId="d29d0a69-1b90-9338-7c06-3c8ad6cd5727" testName="NftApi.Tests.Integration.FileUploadIntegrationTests.UploadPeopleFile_Integration_WithValidApiKey_ProcessesSuccessfully" computerName="SAMJID" duration="00:00:01.5716863" startTime="2025-11-26T20:24:51.7161487+05:30" endTime="2025-11-26T20:24:51.7161491+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9aee1afa-22d2-4f80-a93b-98c5cb5e3e66">
+      <Output>
+        <ErrorInfo>
+          <Message>Microsoft.CSharp.RuntimeBinder.RuntimeBinderException : 'object' does not contain a definition for 'SuccessfulRecords'</Message>
+          <StackTrace>   at CallSite.Target(Closure, CallSite, Object)&#xD;
+   at System.Dynamic.UpdateDelegates.UpdateAndExecute1[T0,TRet](CallSite site, T0 arg0)&#xD;
+   at NftApi.Tests.Integration.FileUploadIntegrationTests.UploadPeopleFile_Integration_WithValidApiKey_ProcessesSuccessfully() in C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\Services\FileUploadIntegrationTests.cs:line 79&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="f3ff9650-0be8-4a81-ad1e-003d13a1a1e1" testId="07a0689a-43e8-5ddb-c242-a5590a3d001f" testName="NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecordsExact_WithInvalidApiKey_ReturnsUnauthorized" computerName="SAMJID" duration="00:00:00.0009290" startTime="2025-11-26T20:24:52.0312154+05:30" endTime="2025-11-26T20:24:52.0312156+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f3ff9650-0be8-4a81-ad1e-003d13a1a1e1" />
+    <UnitTestResult executionId="eceb7564-7880-4292-80f7-5b2f453465c6" testId="ce867aa7-0989-abf2-fbb4-33ad3e5b3547" testName="NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecordsExact_WithMissingApiKey_ReturnsUnauthorized" computerName="SAMJID" duration="00:00:00.0010625" startTime="2025-11-26T20:24:52.0290653+05:30" endTime="2025-11-26T20:24:52.0290655+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="eceb7564-7880-4292-80f7-5b2f453465c6" />
+    <UnitTestResult executionId="5b0cc50d-0804-4a08-9613-255896ae1eb9" testId="ed97e468-3594-9722-50e5-a21e554801ca" testName="NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecords_ValidName_WithValidApiKey_ReturnsOpenRecords" computerName="SAMJID" duration="00:00:00.6106627" startTime="2025-11-26T20:24:51.9565709+05:30" endTime="2025-11-26T20:24:51.9565713+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5b0cc50d-0804-4a08-9613-255896ae1eb9">
+      <Output>
+        <ErrorInfo>
+          <Message>Microsoft.CSharp.RuntimeBinder.RuntimeBinderException : 'object' does not contain a definition for 'Records'</Message>
+          <StackTrace>   at CallSite.Target(Closure, CallSite, Object)&#xD;
+   at System.Dynamic.UpdateDelegates.UpdateAndExecute1[T0,TRet](CallSite site, T0 arg0)&#xD;
+   at NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecords_ValidName_WithValidApiKey_ReturnsOpenRecords() in C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\Controllers\SearchControllerTests.cs:line 104&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="633b7cdf-94a7-422c-9f12-517ea63ffc68" testId="5a26fbab-c920-5b41-4881-8d7c449dbbd6" testName="NftApi.Tests.Integration.FileUploadIntegrationTests.UploadFinancialRecordsFile_Integration_WithValidApiKey_ProcessesSuccessfully" computerName="SAMJID" duration="00:00:00.0490148" startTime="2025-11-26T20:24:51.7671262+05:30" endTime="2025-11-26T20:24:51.7671266+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="633b7cdf-94a7-422c-9f12-517ea63ffc68">
+      <Output>
+        <ErrorInfo>
+          <Message>Microsoft.CSharp.RuntimeBinder.RuntimeBinderException : 'object' does not contain a definition for 'SuccessfulRecords'</Message>
+          <StackTrace>   at CallSite.Target(Closure, CallSite, Object)&#xD;
+   at System.Dynamic.UpdateDelegates.UpdateAndExecute1[T0,TRet](CallSite site, T0 arg0)&#xD;
+   at NftApi.Tests.Integration.FileUploadIntegrationTests.UploadFinancialRecordsFile_Integration_WithValidApiKey_ProcessesSuccessfully() in C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\Services\FileUploadIntegrationTests.cs:line 115&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="00ba99d0-7d9b-4ca4-8cdf-682862bdc90e" testId="50c375dd-f60d-0de2-7e05-9b3577c58423" testName="NftApi.Tests.Services.FileProcessingServiceTests.ProcessPeopleFileAsync_ValidCsv_ReturnsSuccessResult" computerName="SAMJID" duration="00:00:00.0736100" startTime="2025-11-26T20:24:51.6681515+05:30" endTime="2025-11-26T20:24:51.6681520+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="00ba99d0-7d9b-4ca4-8cdf-682862bdc90e" />
+    <UnitTestResult executionId="c3491143-8221-49dc-9aac-7144dbcec4c0" testId="69e76325-2c60-74dc-85d4-4cccc76da433" testName="NftApi.Tests.Services.FileProcessingServiceTests.ProcessFinancialRecordsFileAsync_MixedResults_WithValidApiKey_ReturnsCorrectSummary" computerName="SAMJID" duration="00:00:00.0097392" startTime="2025-11-26T20:24:51.9528954+05:30" endTime="2025-11-26T20:24:51.9528956+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c3491143-8221-49dc-9aac-7144dbcec4c0">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Single() Failure: The collection contained 2 items&#xD;
+Collection: ["Row 4: No matching person found for Nonexistent Pe"···, "Person 'Nonexistent Person' not found"]</Message>
+          <StackTrace>   at NftApi.Tests.Services.FileProcessingServiceTests.ProcessFinancialRecordsFileAsync_MixedResults_WithValidApiKey_ReturnsCorrectSummary() in C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\Services\FileProcessingServiceTests.cs:line 261&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="cdcc33aa-c42e-465a-8bef-4f9d4b20be8f" testId="4d62192c-3077-1aad-e679-4932a36bc44b" testName="NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecordsExact_WithValidApiKey_ReturnsRecords" computerName="SAMJID" duration="00:00:00.0984144" startTime="2025-11-26T20:24:52.0189975+05:30" endTime="2025-11-26T20:24:52.0189977+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="cdcc33aa-c42e-465a-8bef-4f9d4b20be8f">
+      <Output>
+        <ErrorInfo>
+          <Message>Microsoft.CSharp.RuntimeBinder.RuntimeBinderException : 'object' does not contain a definition for 'Records'</Message>
+          <StackTrace>   at CallSite.Target(Closure, CallSite, Object)&#xD;
+   at System.Dynamic.UpdateDelegates.UpdateAndExecute1[T0,TRet](CallSite site, T0 arg0)&#xD;
+   at NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecordsExact_WithValidApiKey_ReturnsRecords() in C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\Controllers\SearchControllerTests.cs:line 165&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="4f86942b-79d3-44eb-b7f0-848ac06ddbaf" testId="fb78dced-7849-aa3b-f191-ccf0bb85112a" testName="NftApi.Tests.Services.FileProcessingServiceTests.ProcessFinancialRecordsFileAsync_MultipleFinancialRecords_WithValidApiKey_ReturnsSuccess" computerName="SAMJID" duration="00:00:00.0110997" startTime="2025-11-26T20:24:51.9534512+05:30" endTime="2025-11-26T20:24:51.9534513+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4f86942b-79d3-44eb-b7f0-848ac06ddbaf" />
+    <UnitTestResult executionId="a69f44ae-76ba-4a2c-92b5-4ea05a708c4a" testId="1f032a6d-6f26-72f5-f252-6ec44d71849f" testName="NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecords_InvalidName_ReturnsBadRequest" computerName="SAMJID" duration="00:00:00.0012918" startTime="2025-11-26T20:24:52.0251074+05:30" endTime="2025-11-26T20:24:52.0251076+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a69f44ae-76ba-4a2c-92b5-4ea05a708c4a" />
+    <UnitTestResult executionId="c3a71f4d-489c-49d0-9ddb-2c333798fe79" testId="136692e0-fde1-383b-3d48-20c852268c06" testName="NftApi.Tests.Services.FileProcessingServiceTests.ProcessPeopleFileAsync_MalformedCsv_WithValidApiKey_ReturnsFailedRecords" computerName="SAMJID" duration="00:00:00.0081233" startTime="2025-11-26T20:24:51.9542212+05:30" endTime="2025-11-26T20:24:51.9542217+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c3a71f4d-489c-49d0-9ddb-2c333798fe79" />
+    <UnitTestResult executionId="76036498-66ee-49b0-bd66-d8873a7f7b9f" testId="42f88624-c08d-5ec8-0ffe-67e99fc357b4" testName="NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecords_NoMatchingPerson_ReturnsEmptyList" computerName="SAMJID" duration="00:00:00.0029682" startTime="2025-11-26T20:24:51.9913951+05:30" endTime="2025-11-26T20:24:51.9913952+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="76036498-66ee-49b0-bd66-d8873a7f7b9f">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.NotNull() Failure: Value is null</Message>
+          <StackTrace>   at NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecords_NoMatchingPerson_ReturnsEmptyList() in C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\Controllers\SearchControllerTests.cs:line 323&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="a45b739d-e6e2-4aed-be44-8791ec1effb8" testId="c3ded324-f33b-c9ba-9fe0-395449b7da66" testName="NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecords_ClosedRecords_ReturnsEmptyList" computerName="SAMJID" duration="00:00:00.0047325" startTime="2025-11-26T20:24:52.0243203+05:30" endTime="2025-11-26T20:24:52.0243204+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a45b739d-e6e2-4aed-be44-8791ec1effb8">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.NotNull() Failure: Value is null</Message>
+          <StackTrace>   at NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecords_ClosedRecords_ReturnsEmptyList() in C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\Controllers\SearchControllerTests.cs:line 366&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="cb7c82d2-0378-4c55-b121-95f8816b4f11" testId="9e369edf-0f13-996d-bea1-8fad419056bd" testName="NftApi.Tests.Services.FileProcessingServiceTests.ProcessFinancialRecordsFileAsync_InvalidAmountFormat_WithValidApiKey_ReturnsFailedRecord" computerName="SAMJID" duration="00:00:00.0070312" startTime="2025-11-26T20:24:51.9906972+05:30" endTime="2025-11-26T20:24:51.9906973+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="cb7c82d2-0378-4c55-b121-95f8816b4f11" />
+    <UnitTestResult executionId="5fa6fb0d-eb37-4e38-a425-e581e2e0b53e" testId="76ce9237-cb92-d8ee-4870-f01982040999" testName="NftApi.Tests.Services.FileProcessingServiceTests.ProcessPeopleFileAsync_LargeFile_WithValidApiKey_HandlesAllRecords" computerName="SAMJID" duration="00:00:01.5219069" startTime="2025-11-26T20:24:51.5944179+05:30" endTime="2025-11-26T20:24:51.5944185+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5fa6fb0d-eb37-4e38-a425-e581e2e0b53e" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecords_WithMissingApiKey_ReturnsUnauthorized" storage="c:\users\lenovo\onedrive\desktop\.net test\nftapi\nftapi.tests\bin\debug\net8.0\nftapi.tests.dll" id="6cf21cc2-de0e-8d5d-e418-56a2caf644b7">
+      <Execution id="05214ba9-8ffb-4b2d-b1ab-8264d94fc731" />
+      <TestMethod codeBase="C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\bin\Debug\net8.0\NftApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NftApi.Tests.Controllers.SearchControllerTests" name="SearchFinancialRecords_WithMissingApiKey_ReturnsUnauthorized" />
+    </UnitTest>
+    <UnitTest name="NftApi.Tests.Services.FileProcessingServiceTests.ProcessFinancialRecordsFileAsync_PersonNotFound_WithValidApiKey_ReturnsFailedRecord" storage="c:\users\lenovo\onedrive\desktop\.net test\nftapi\nftapi.tests\bin\debug\net8.0\nftapi.tests.dll" id="23110be9-0648-8b30-e045-08ae61432204">
+      <Execution id="42910334-71e0-482c-90f4-d09d94d426ba" />
+      <TestMethod codeBase="C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\bin\Debug\net8.0\NftApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NftApi.Tests.Services.FileProcessingServiceTests" name="ProcessFinancialRecordsFileAsync_PersonNotFound_WithValidApiKey_ReturnsFailedRecord" />
+    </UnitTest>
+    <UnitTest name="NftApi.Tests.Services.FileProcessingServiceTests.ProcessPeopleFileAsync_MalformedCsv_WithValidApiKey_ReturnsFailedRecords" storage="c:\users\lenovo\onedrive\desktop\.net test\nftapi\nftapi.tests\bin\debug\net8.0\nftapi.tests.dll" id="136692e0-fde1-383b-3d48-20c852268c06">
+      <Execution id="c3a71f4d-489c-49d0-9ddb-2c333798fe79" />
+      <TestMethod codeBase="C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\bin\Debug\net8.0\NftApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NftApi.Tests.Services.FileProcessingServiceTests" name="ProcessPeopleFileAsync_MalformedCsv_WithValidApiKey_ReturnsFailedRecords" />
+    </UnitTest>
+    <UnitTest name="NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecords_ValidName_WithValidApiKey_ReturnsOpenRecords" storage="c:\users\lenovo\onedrive\desktop\.net test\nftapi\nftapi.tests\bin\debug\net8.0\nftapi.tests.dll" id="ed97e468-3594-9722-50e5-a21e554801ca">
+      <Execution id="5b0cc50d-0804-4a08-9613-255896ae1eb9" />
+      <TestMethod codeBase="C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\bin\Debug\net8.0\NftApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NftApi.Tests.Controllers.SearchControllerTests" name="SearchFinancialRecords_ValidName_WithValidApiKey_ReturnsOpenRecords" />
+    </UnitTest>
+    <UnitTest name="NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecords_ValidName_ReturnsOpenRecords" storage="c:\users\lenovo\onedrive\desktop\.net test\nftapi\nftapi.tests\bin\debug\net8.0\nftapi.tests.dll" id="9754441a-2ab0-adfe-99d6-20442c2a1e42">
+      <Execution id="f2eab8cc-8714-43f7-af18-54480b0df9ad" />
+      <TestMethod codeBase="C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\bin\Debug\net8.0\NftApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NftApi.Tests.Controllers.SearchControllerTests" name="SearchFinancialRecords_ValidName_ReturnsOpenRecords" />
+    </UnitTest>
+    <UnitTest name="NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecords_MultipleValidApiKeys_WorksWithAnyValidKey" storage="c:\users\lenovo\onedrive\desktop\.net test\nftapi\nftapi.tests\bin\debug\net8.0\nftapi.tests.dll" id="5784ea11-7feb-9b56-987f-bd2dfc0bfc46">
+      <Execution id="9b91d865-d317-4a04-80f1-2c0c9e1571f9" />
+      <TestMethod codeBase="C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\bin\Debug\net8.0\NftApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NftApi.Tests.Controllers.SearchControllerTests" name="SearchFinancialRecords_MultipleValidApiKeys_WorksWithAnyValidKey" />
+    </UnitTest>
+    <UnitTest name="NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecords_WithInvalidApiKey_ReturnsUnauthorized" storage="c:\users\lenovo\onedrive\desktop\.net test\nftapi\nftapi.tests\bin\debug\net8.0\nftapi.tests.dll" id="0c75ecf7-d2ae-dd01-6d52-a17e52cb4b33">
+      <Execution id="9506c54d-3841-4645-95b6-c73fd9ee0950" />
+      <TestMethod codeBase="C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\bin\Debug\net8.0\NftApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NftApi.Tests.Controllers.SearchControllerTests" name="SearchFinancialRecords_WithInvalidApiKey_ReturnsUnauthorized" />
+    </UnitTest>
+    <UnitTest name="NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecords_EmptyName_ReturnsBadRequest" storage="c:\users\lenovo\onedrive\desktop\.net test\nftapi\nftapi.tests\bin\debug\net8.0\nftapi.tests.dll" id="2d6ef797-4006-35e9-bda2-b9759c839199">
+      <Execution id="eee5b43a-06dc-43f5-bc68-8cfe673e8fff" />
+      <TestMethod codeBase="C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\bin\Debug\net8.0\NftApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NftApi.Tests.Controllers.SearchControllerTests" name="SearchFinancialRecords_EmptyName_ReturnsBadRequest" />
+    </UnitTest>
+    <UnitTest name="NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecords_NoMatchingPerson_ReturnsEmptyList" storage="c:\users\lenovo\onedrive\desktop\.net test\nftapi\nftapi.tests\bin\debug\net8.0\nftapi.tests.dll" id="42f88624-c08d-5ec8-0ffe-67e99fc357b4">
+      <Execution id="76036498-66ee-49b0-bd66-d8873a7f7b9f" />
+      <TestMethod codeBase="C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\bin\Debug\net8.0\NftApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NftApi.Tests.Controllers.SearchControllerTests" name="SearchFinancialRecords_NoMatchingPerson_ReturnsEmptyList" />
+    </UnitTest>
+    <UnitTest name="NftApi.Tests.Integration.FileUploadIntegrationTests.UploadPeopleFile_Integration_WithInvalidApiKey_ReturnsUnauthorized" storage="c:\users\lenovo\onedrive\desktop\.net test\nftapi\nftapi.tests\bin\debug\net8.0\nftapi.tests.dll" id="ca2e23ac-285b-015b-a9f7-f0473bd3ff69">
+      <Execution id="c1b48fc5-999f-437a-a0b9-e4367d2b6369" />
+      <TestMethod codeBase="C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\bin\Debug\net8.0\NftApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NftApi.Tests.Integration.FileUploadIntegrationTests" name="UploadPeopleFile_Integration_WithInvalidApiKey_ReturnsUnauthorized" />
+    </UnitTest>
+    <UnitTest name="NftApi.Tests.Services.FileProcessingServiceTests.ProcessFinancialRecordsFileAsync_InvalidAmountFormat_WithValidApiKey_ReturnsFailedRecord" storage="c:\users\lenovo\onedrive\desktop\.net test\nftapi\nftapi.tests\bin\debug\net8.0\nftapi.tests.dll" id="9e369edf-0f13-996d-bea1-8fad419056bd">
+      <Execution id="cb7c82d2-0378-4c55-b121-95f8816b4f11" />
+      <TestMethod codeBase="C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\bin\Debug\net8.0\NftApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NftApi.Tests.Services.FileProcessingServiceTests" name="ProcessFinancialRecordsFileAsync_InvalidAmountFormat_WithValidApiKey_ReturnsFailedRecord" />
+    </UnitTest>
+    <UnitTest name="NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecords_ClosedRecords_ReturnsEmptyList" storage="c:\users\lenovo\onedrive\desktop\.net test\nftapi\nftapi.tests\bin\debug\net8.0\nftapi.tests.dll" id="c3ded324-f33b-c9ba-9fe0-395449b7da66">
+      <Execution id="a45b739d-e6e2-4aed-be44-8791ec1effb8" />
+      <TestMethod codeBase="C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\bin\Debug\net8.0\NftApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NftApi.Tests.Controllers.SearchControllerTests" name="SearchFinancialRecords_ClosedRecords_ReturnsEmptyList" />
+    </UnitTest>
+    <UnitTest name="NftApi.Tests.Services.FileProcessingServiceTests.ProcessFinancialRecordsFileAsync_ValidCsv_WithValidApiKey_ReturnsSuccessResult" storage="c:\users\lenovo\onedrive\desktop\.net test\nftapi\nftapi.tests\bin\debug\net8.0\nftapi.tests.dll" id="002ab18f-bd63-567e-18d3-2915fbad8db9">
+      <Execution id="3e013d44-c914-4fa9-9ac8-c5e0918e3b1d" />
+      <TestMethod codeBase="C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\bin\Debug\net8.0\NftApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NftApi.Tests.Services.FileProcessingServiceTests" name="ProcessFinancialRecordsFileAsync_ValidCsv_WithValidApiKey_ReturnsSuccessResult" />
+    </UnitTest>
+    <UnitTest name="NftApi.Tests.Services.FileProcessingServiceTests.ProcessPeopleFileAsync_EmptyFile_WithValidApiKey_ReturnsZeroRecords" storage="c:\users\lenovo\onedrive\desktop\.net test\nftapi\nftapi.tests\bin\debug\net8.0\nftapi.tests.dll" id="7665ebd4-03da-8d31-911d-e962a7127bee">
+      <Execution id="3c10d638-fe5e-426b-91c2-e206f048bb8a" />
+      <TestMethod codeBase="C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\bin\Debug\net8.0\NftApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NftApi.Tests.Services.FileProcessingServiceTests" name="ProcessPeopleFileAsync_EmptyFile_WithValidApiKey_ReturnsZeroRecords" />
+    </UnitTest>
+    <UnitTest name="NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecords_InvalidName_ReturnsBadRequest" storage="c:\users\lenovo\onedrive\desktop\.net test\nftapi\nftapi.tests\bin\debug\net8.0\nftapi.tests.dll" id="1f032a6d-6f26-72f5-f252-6ec44d71849f">
+      <Execution id="a69f44ae-76ba-4a2c-92b5-4ea05a708c4a" />
+      <TestMethod codeBase="C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\bin\Debug\net8.0\NftApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NftApi.Tests.Controllers.SearchControllerTests" name="SearchFinancialRecords_InvalidName_ReturnsBadRequest" />
+    </UnitTest>
+    <UnitTest name="NftApi.Tests.Integration.FileUploadIntegrationTests.UploadFinancialRecordsFile_Integration_WithValidApiKey_ProcessesSuccessfully" storage="c:\users\lenovo\onedrive\desktop\.net test\nftapi\nftapi.tests\bin\debug\net8.0\nftapi.tests.dll" id="5a26fbab-c920-5b41-4881-8d7c449dbbd6">
+      <Execution id="633b7cdf-94a7-422c-9f12-517ea63ffc68" />
+      <TestMethod codeBase="C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\bin\Debug\net8.0\NftApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NftApi.Tests.Integration.FileUploadIntegrationTests" name="UploadFinancialRecordsFile_Integration_WithValidApiKey_ProcessesSuccessfully" />
+    </UnitTest>
+    <UnitTest name="NftApi.Tests.Services.FileProcessingServiceTests.ProcessPeopleFileAsync_ValidCsv_WithValidApiKey_ReturnsSuccessResult" storage="c:\users\lenovo\onedrive\desktop\.net test\nftapi\nftapi.tests\bin\debug\net8.0\nftapi.tests.dll" id="4b402dfa-bc0e-8749-7e4d-4e2f4ecc03cf">
+      <Execution id="85cdda85-eb16-42b8-aac3-59352d1235a7" />
+      <TestMethod codeBase="C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\bin\Debug\net8.0\NftApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NftApi.Tests.Services.FileProcessingServiceTests" name="ProcessPeopleFileAsync_ValidCsv_WithValidApiKey_ReturnsSuccessResult" />
+    </UnitTest>
+    <UnitTest name="NftApi.Tests.Integration.FileUploadIntegrationTests.UploadPeopleFile_Integration_WithValidApiKey_ProcessesSuccessfully" storage="c:\users\lenovo\onedrive\desktop\.net test\nftapi\nftapi.tests\bin\debug\net8.0\nftapi.tests.dll" id="d29d0a69-1b90-9338-7c06-3c8ad6cd5727">
+      <Execution id="9aee1afa-22d2-4f80-a93b-98c5cb5e3e66" />
+      <TestMethod codeBase="C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\bin\Debug\net8.0\NftApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NftApi.Tests.Integration.FileUploadIntegrationTests" name="UploadPeopleFile_Integration_WithValidApiKey_ProcessesSuccessfully" />
+    </UnitTest>
+    <UnitTest name="NftApi.Tests.Services.FileProcessingServiceTests.ProcessPeopleFileAsync_InvalidCsv_ReturnsErrorResult" storage="c:\users\lenovo\onedrive\desktop\.net test\nftapi\nftapi.tests\bin\debug\net8.0\nftapi.tests.dll" id="aaeb3257-ff91-9c39-37fd-37d3156ee5d8">
+      <Execution id="6b5b9178-c308-41ac-8790-1c5996e58af9" />
+      <TestMethod codeBase="C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\bin\Debug\net8.0\NftApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NftApi.Tests.Services.FileProcessingServiceTests" name="ProcessPeopleFileAsync_InvalidCsv_ReturnsErrorResult" />
+    </UnitTest>
+    <UnitTest name="NftApi.Tests.Services.FileProcessingServiceTests.ProcessFinancialRecordsFileAsync_MixedResults_WithValidApiKey_ReturnsCorrectSummary" storage="c:\users\lenovo\onedrive\desktop\.net test\nftapi\nftapi.tests\bin\debug\net8.0\nftapi.tests.dll" id="69e76325-2c60-74dc-85d4-4cccc76da433">
+      <Execution id="c3491143-8221-49dc-9aac-7144dbcec4c0" />
+      <TestMethod codeBase="C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\bin\Debug\net8.0\NftApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NftApi.Tests.Services.FileProcessingServiceTests" name="ProcessFinancialRecordsFileAsync_MixedResults_WithValidApiKey_ReturnsCorrectSummary" />
+    </UnitTest>
+    <UnitTest name="NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecords_ValidApiKeyButNoData_ReturnsEmptyList" storage="c:\users\lenovo\onedrive\desktop\.net test\nftapi\nftapi.tests\bin\debug\net8.0\nftapi.tests.dll" id="0699c031-42e0-2dcb-27f4-27498e5cde95">
+      <Execution id="5a0c0c45-674a-4521-915c-f0fdd99fbaaf" />
+      <TestMethod codeBase="C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\bin\Debug\net8.0\NftApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NftApi.Tests.Controllers.SearchControllerTests" name="SearchFinancialRecords_ValidApiKeyButNoData_ReturnsEmptyList" />
+    </UnitTest>
+    <UnitTest name="NftApi.Tests.Services.FileProcessingServiceTests.ProcessPeopleFileAsync_LargeFile_WithValidApiKey_HandlesAllRecords" storage="c:\users\lenovo\onedrive\desktop\.net test\nftapi\nftapi.tests\bin\debug\net8.0\nftapi.tests.dll" id="76ce9237-cb92-d8ee-4870-f01982040999">
+      <Execution id="5fa6fb0d-eb37-4e38-a425-e581e2e0b53e" />
+      <TestMethod codeBase="C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\bin\Debug\net8.0\NftApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NftApi.Tests.Services.FileProcessingServiceTests" name="ProcessPeopleFileAsync_LargeFile_WithValidApiKey_HandlesAllRecords" />
+    </UnitTest>
+    <UnitTest name="NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecordsExact_WithMissingApiKey_ReturnsUnauthorized" storage="c:\users\lenovo\onedrive\desktop\.net test\nftapi\nftapi.tests\bin\debug\net8.0\nftapi.tests.dll" id="ce867aa7-0989-abf2-fbb4-33ad3e5b3547">
+      <Execution id="eceb7564-7880-4292-80f7-5b2f453465c6" />
+      <TestMethod codeBase="C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\bin\Debug\net8.0\NftApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NftApi.Tests.Controllers.SearchControllerTests" name="SearchFinancialRecordsExact_WithMissingApiKey_ReturnsUnauthorized" />
+    </UnitTest>
+    <UnitTest name="NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecordsExact_WithInvalidApiKey_ReturnsUnauthorized" storage="c:\users\lenovo\onedrive\desktop\.net test\nftapi\nftapi.tests\bin\debug\net8.0\nftapi.tests.dll" id="07a0689a-43e8-5ddb-c242-a5590a3d001f">
+      <Execution id="f3ff9650-0be8-4a81-ad1e-003d13a1a1e1" />
+      <TestMethod codeBase="C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\bin\Debug\net8.0\NftApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NftApi.Tests.Controllers.SearchControllerTests" name="SearchFinancialRecordsExact_WithInvalidApiKey_ReturnsUnauthorized" />
+    </UnitTest>
+    <UnitTest name="NftApi.Tests.Services.FileProcessingServiceTests.ProcessPeopleFileAsync_ValidCsv_ReturnsSuccessResult" storage="c:\users\lenovo\onedrive\desktop\.net test\nftapi\nftapi.tests\bin\debug\net8.0\nftapi.tests.dll" id="50c375dd-f60d-0de2-7e05-9b3577c58423">
+      <Execution id="00ba99d0-7d9b-4ca4-8cdf-682862bdc90e" />
+      <TestMethod codeBase="C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\bin\Debug\net8.0\NftApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NftApi.Tests.Services.FileProcessingServiceTests" name="ProcessPeopleFileAsync_ValidCsv_ReturnsSuccessResult" />
+    </UnitTest>
+    <UnitTest name="NftApi.Tests.Services.FileProcessingServiceTests.ProcessPeopleFileAsync_MultipleRecords_WithValidApiKey_ReturnsCorrectCounts" storage="c:\users\lenovo\onedrive\desktop\.net test\nftapi\nftapi.tests\bin\debug\net8.0\nftapi.tests.dll" id="c36e2b06-7297-0aea-83a7-feb098896f00">
+      <Execution id="2ec1b20a-ef09-40c9-839b-3d634c9e3a5d" />
+      <TestMethod codeBase="C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\bin\Debug\net8.0\NftApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NftApi.Tests.Services.FileProcessingServiceTests" name="ProcessPeopleFileAsync_MultipleRecords_WithValidApiKey_ReturnsCorrectCounts" />
+    </UnitTest>
+    <UnitTest name="NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecordsExact_WithValidApiKey_ReturnsRecords" storage="c:\users\lenovo\onedrive\desktop\.net test\nftapi\nftapi.tests\bin\debug\net8.0\nftapi.tests.dll" id="4d62192c-3077-1aad-e679-4932a36bc44b">
+      <Execution id="cdcc33aa-c42e-465a-8bef-4f9d4b20be8f" />
+      <TestMethod codeBase="C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\bin\Debug\net8.0\NftApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NftApi.Tests.Controllers.SearchControllerTests" name="SearchFinancialRecordsExact_WithValidApiKey_ReturnsRecords" />
+    </UnitTest>
+    <UnitTest name="NftApi.Tests.Services.FileProcessingServiceTests.ProcessFinancialRecordsFileAsync_ValidCsv_ReturnsSuccessResult" storage="c:\users\lenovo\onedrive\desktop\.net test\nftapi\nftapi.tests\bin\debug\net8.0\nftapi.tests.dll" id="8530dead-ebf0-5964-b67d-6b393ed4cfab">
+      <Execution id="9b0747d7-60db-4769-8a9a-e72e47b167de" />
+      <TestMethod codeBase="C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\bin\Debug\net8.0\NftApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NftApi.Tests.Services.FileProcessingServiceTests" name="ProcessFinancialRecordsFileAsync_ValidCsv_ReturnsSuccessResult" />
+    </UnitTest>
+    <UnitTest name="NftApi.Tests.Services.FileProcessingServiceTests.ProcessFinancialRecordsFileAsync_MultipleFinancialRecords_WithValidApiKey_ReturnsSuccess" storage="c:\users\lenovo\onedrive\desktop\.net test\nftapi\nftapi.tests\bin\debug\net8.0\nftapi.tests.dll" id="fb78dced-7849-aa3b-f191-ccf0bb85112a">
+      <Execution id="4f86942b-79d3-44eb-b7f0-848ac06ddbaf" />
+      <TestMethod codeBase="C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\bin\Debug\net8.0\NftApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NftApi.Tests.Services.FileProcessingServiceTests" name="ProcessFinancialRecordsFileAsync_MultipleFinancialRecords_WithValidApiKey_ReturnsSuccess" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="2d6ef797-4006-35e9-bda2-b9759c839199" executionId="eee5b43a-06dc-43f5-bc68-8cfe673e8fff" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6cf21cc2-de0e-8d5d-e418-56a2caf644b7" executionId="05214ba9-8ffb-4b2d-b1ab-8264d94fc731" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7665ebd4-03da-8d31-911d-e962a7127bee" executionId="3c10d638-fe5e-426b-91c2-e206f048bb8a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="23110be9-0648-8b30-e045-08ae61432204" executionId="42910334-71e0-482c-90f4-d09d94d426ba" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5784ea11-7feb-9b56-987f-bd2dfc0bfc46" executionId="9b91d865-d317-4a04-80f1-2c0c9e1571f9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="002ab18f-bd63-567e-18d3-2915fbad8db9" executionId="3e013d44-c914-4fa9-9ac8-c5e0918e3b1d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8530dead-ebf0-5964-b67d-6b393ed4cfab" executionId="9b0747d7-60db-4769-8a9a-e72e47b167de" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9754441a-2ab0-adfe-99d6-20442c2a1e42" executionId="f2eab8cc-8714-43f7-af18-54480b0df9ad" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="aaeb3257-ff91-9c39-37fd-37d3156ee5d8" executionId="6b5b9178-c308-41ac-8790-1c5996e58af9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4b402dfa-bc0e-8749-7e4d-4e2f4ecc03cf" executionId="85cdda85-eb16-42b8-aac3-59352d1235a7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ca2e23ac-285b-015b-a9f7-f0473bd3ff69" executionId="c1b48fc5-999f-437a-a0b9-e4367d2b6369" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c36e2b06-7297-0aea-83a7-feb098896f00" executionId="2ec1b20a-ef09-40c9-839b-3d634c9e3a5d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0c75ecf7-d2ae-dd01-6d52-a17e52cb4b33" executionId="9506c54d-3841-4645-95b6-c73fd9ee0950" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0699c031-42e0-2dcb-27f4-27498e5cde95" executionId="5a0c0c45-674a-4521-915c-f0fdd99fbaaf" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d29d0a69-1b90-9338-7c06-3c8ad6cd5727" executionId="9aee1afa-22d2-4f80-a93b-98c5cb5e3e66" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="07a0689a-43e8-5ddb-c242-a5590a3d001f" executionId="f3ff9650-0be8-4a81-ad1e-003d13a1a1e1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ce867aa7-0989-abf2-fbb4-33ad3e5b3547" executionId="eceb7564-7880-4292-80f7-5b2f453465c6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ed97e468-3594-9722-50e5-a21e554801ca" executionId="5b0cc50d-0804-4a08-9613-255896ae1eb9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5a26fbab-c920-5b41-4881-8d7c449dbbd6" executionId="633b7cdf-94a7-422c-9f12-517ea63ffc68" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="50c375dd-f60d-0de2-7e05-9b3577c58423" executionId="00ba99d0-7d9b-4ca4-8cdf-682862bdc90e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="69e76325-2c60-74dc-85d4-4cccc76da433" executionId="c3491143-8221-49dc-9aac-7144dbcec4c0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4d62192c-3077-1aad-e679-4932a36bc44b" executionId="cdcc33aa-c42e-465a-8bef-4f9d4b20be8f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fb78dced-7849-aa3b-f191-ccf0bb85112a" executionId="4f86942b-79d3-44eb-b7f0-848ac06ddbaf" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1f032a6d-6f26-72f5-f252-6ec44d71849f" executionId="a69f44ae-76ba-4a2c-92b5-4ea05a708c4a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="136692e0-fde1-383b-3d48-20c852268c06" executionId="c3a71f4d-489c-49d0-9ddb-2c333798fe79" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="42f88624-c08d-5ec8-0ffe-67e99fc357b4" executionId="76036498-66ee-49b0-bd66-d8873a7f7b9f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c3ded324-f33b-c9ba-9fe0-395449b7da66" executionId="a45b739d-e6e2-4aed-be44-8791ec1effb8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9e369edf-0f13-996d-bea1-8fad419056bd" executionId="cb7c82d2-0378-4c55-b121-95f8816b4f11" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="76ce9237-cb92-d8ee-4870-f01982040999" executionId="5fa6fb0d-eb37-4e38-a425-e581e2e0b53e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Failed">
+    <Counters total="29" executed="29" passed="19" failed="10" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.5.3.1+6b60a9e56a (64-bit .NET 8.0.21)&#xD;
+[xUnit.net 00:00:00.90]   Discovering: NftApi.Tests&#xD;
+[xUnit.net 00:00:01.02]   Discovered:  NftApi.Tests&#xD;
+[xUnit.net 00:00:01.02]   Starting:    NftApi.Tests&#xD;
+[xUnit.net 00:00:02.75]       Microsoft.CSharp.RuntimeBinder.RuntimeBinderException : 'object' does not contain a definition for 'SuccessfulRecords'&#xD;
+[xUnit.net 00:00:02.75]       Stack Trace:&#xD;
+[xUnit.net 00:00:02.75]            at CallSite.Target(Closure, CallSite, Object)&#xD;
+[xUnit.net 00:00:02.75]            at System.Dynamic.UpdateDelegates.UpdateAndExecute1[T0,TRet](CallSite site, T0 arg0)&#xD;
+[xUnit.net 00:00:02.75]         C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\Services\FileUploadIntegrationTests.cs(79,0): at NftApi.Tests.Integration.FileUploadIntegrationTests.UploadPeopleFile_Integration_WithValidApiKey_ProcessesSuccessfully()&#xD;
+[xUnit.net 00:00:02.75]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:02.80]       Microsoft.CSharp.RuntimeBinder.RuntimeBinderException : 'object' does not contain a definition for 'SuccessfulRecords'&#xD;
+[xUnit.net 00:00:02.81]       Stack Trace:&#xD;
+[xUnit.net 00:00:02.81]            at CallSite.Target(Closure, CallSite, Object)&#xD;
+[xUnit.net 00:00:02.81]            at System.Dynamic.UpdateDelegates.UpdateAndExecute1[T0,TRet](CallSite site, T0 arg0)&#xD;
+[xUnit.net 00:00:02.81]         C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\Services\FileUploadIntegrationTests.cs(115,0): at NftApi.Tests.Integration.FileUploadIntegrationTests.UploadFinancialRecordsFile_Integration_WithValidApiKey_ProcessesSuccessfully()&#xD;
+[xUnit.net 00:00:02.81]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:02.90]       Assert.Single() Failure: The collection contained 2 items&#xD;
+[xUnit.net 00:00:02.90]       Collection: ["Row 2: No matching person found for Nonexistent Pe"···, "Person 'Nonexistent Person' not found"]&#xD;
+[xUnit.net 00:00:02.90]       Stack Trace:&#xD;
+[xUnit.net 00:00:02.90]         C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\Services\FileProcessingServiceTests.cs(118,0): at NftApi.Tests.Services.FileProcessingServiceTests.ProcessFinancialRecordsFileAsync_PersonNotFound_WithValidApiKey_ReturnsFailedRecord()&#xD;
+[xUnit.net 00:00:02.90]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:02.99]       Assert.Single() Failure: The collection contained 2 items&#xD;
+[xUnit.net 00:00:02.99]       Collection: ["Row 4: No matching person found for Nonexistent Pe"···, "Person 'Nonexistent Person' not found"]&#xD;
+[xUnit.net 00:00:02.99]       Stack Trace:&#xD;
+[xUnit.net 00:00:02.99]         C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\Services\FileProcessingServiceTests.cs(261,0): at NftApi.Tests.Services.FileProcessingServiceTests.ProcessFinancialRecordsFileAsync_MixedResults_WithValidApiKey_ReturnsCorrectSummary()&#xD;
+[xUnit.net 00:00:02.99]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:02.99]       Microsoft.CSharp.RuntimeBinder.RuntimeBinderException : 'object' does not contain a definition for 'Records'&#xD;
+[xUnit.net 00:00:03.00]       Stack Trace:&#xD;
+[xUnit.net 00:00:03.00]            at CallSite.Target(Closure, CallSite, Object)&#xD;
+[xUnit.net 00:00:03.00]            at System.Dynamic.UpdateDelegates.UpdateAndExecute1[T0,TRet](CallSite site, T0 arg0)&#xD;
+[xUnit.net 00:00:03.00]         C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\Controllers\SearchControllerTests.cs(104,0): at NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecords_ValidName_WithValidApiKey_ReturnsOpenRecords()&#xD;
+[xUnit.net 00:00:03.00]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:03.03]       Assert.NotNull() Failure: Value is null&#xD;
+[xUnit.net 00:00:03.03]       Stack Trace:&#xD;
+[xUnit.net 00:00:03.03]         C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\Controllers\SearchControllerTests.cs(323,0): at NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecords_NoMatchingPerson_ReturnsEmptyList()&#xD;
+[xUnit.net 00:00:03.03]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:03.06]       Microsoft.CSharp.RuntimeBinder.RuntimeBinderException : 'object' does not contain a definition for 'Records'&#xD;
+[xUnit.net 00:00:03.06]       Stack Trace:&#xD;
+[xUnit.net 00:00:03.06]            at CallSite.Target(Closure, CallSite, Object)&#xD;
+[xUnit.net 00:00:03.06]            at System.Dynamic.UpdateDelegates.UpdateAndExecute1[T0,TRet](CallSite site, T0 arg0)&#xD;
+[xUnit.net 00:00:03.06]         C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\Controllers\SearchControllerTests.cs(165,0): at NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecordsExact_WithValidApiKey_ReturnsRecords()&#xD;
+[xUnit.net 00:00:03.06]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:03.06]       Assert.NotNull() Failure: Value is null&#xD;
+[xUnit.net 00:00:03.06]       Stack Trace:&#xD;
+[xUnit.net 00:00:03.06]         C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\Controllers\SearchControllerTests.cs(366,0): at NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecords_ClosedRecords_ReturnsEmptyList()&#xD;
+[xUnit.net 00:00:03.06]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:03.07]       Assert.IsType() Failure: Value is not the exact type&#xD;
+[xUnit.net 00:00:03.07]       Expected: typeof(Microsoft.AspNetCore.Mvc.OkObjectResult)&#xD;
+[xUnit.net 00:00:03.07]       Actual:   typeof(Microsoft.AspNetCore.Mvc.BadRequestObjectResult)&#xD;
+[xUnit.net 00:00:03.07]       Stack Trace:&#xD;
+[xUnit.net 00:00:03.07]         C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\Controllers\SearchControllerTests.cs(386,0): at NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecords_ValidApiKeyButNoData_ReturnsEmptyList()&#xD;
+[xUnit.net 00:00:03.07]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:03.07]       Assert.NotNull() Failure: Value is null&#xD;
+[xUnit.net 00:00:03.07]       Stack Trace:&#xD;
+[xUnit.net 00:00:03.07]         C:\Users\LENOVO\OneDrive\Desktop\.NET Test\NftApi\NftApi.Tests\Controllers\SearchControllerTests.cs(273,0): at NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecords_ValidName_ReturnsOpenRecords()&#xD;
+[xUnit.net 00:00:03.07]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:03.10]   Finished:    NftApi.Tests&#xD;
+</StdOut>
+    </Output>
+    <RunInfos>
+      <RunInfo computerName="SAMJID" outcome="Error" timestamp="2025-11-26T20:24:51.7111191+05:30">
+        <Text>[xUnit.net 00:00:02.75]     NftApi.Tests.Integration.FileUploadIntegrationTests.UploadPeopleFile_Integration_WithValidApiKey_ProcessesSuccessfully [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="SAMJID" outcome="Error" timestamp="2025-11-26T20:24:51.7417359+05:30">
+        <Text>[xUnit.net 00:00:02.78]     NftApi.Tests.Integration.FileUploadIntegrationTests.UploadFinancialRecordsFile_Integration_WithValidApiKey_ProcessesSuccessfully [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="SAMJID" outcome="Error" timestamp="2025-11-26T20:24:51.8573945+05:30">
+        <Text>[xUnit.net 00:00:02.90]     NftApi.Tests.Services.FileProcessingServiceTests.ProcessFinancialRecordsFileAsync_PersonNotFound_WithValidApiKey_ReturnsFailedRecord [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="SAMJID" outcome="Error" timestamp="2025-11-26T20:24:52.2898865+05:30">
+        <Text>[xUnit.net 00:00:02.99]     NftApi.Tests.Services.FileProcessingServiceTests.ProcessFinancialRecordsFileAsync_MixedResults_WithValidApiKey_ReturnsCorrectSummary [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="SAMJID" outcome="Error" timestamp="2025-11-26T20:24:52.2911377+05:30">
+        <Text>[xUnit.net 00:00:02.99]     NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecords_ValidName_WithValidApiKey_ReturnsOpenRecords [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="SAMJID" outcome="Error" timestamp="2025-11-26T20:24:52.2949377+05:30">
+        <Text>[xUnit.net 00:00:03.03]     NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecords_NoMatchingPerson_ReturnsEmptyList [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="SAMJID" outcome="Error" timestamp="2025-11-26T20:24:52.2958450+05:30">
+        <Text>[xUnit.net 00:00:03.06]     NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecordsExact_WithValidApiKey_ReturnsRecords [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="SAMJID" outcome="Error" timestamp="2025-11-26T20:24:52.2971525+05:30">
+        <Text>[xUnit.net 00:00:03.06]     NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecords_ClosedRecords_ReturnsEmptyList [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="SAMJID" outcome="Error" timestamp="2025-11-26T20:24:52.2980326+05:30">
+        <Text>[xUnit.net 00:00:03.07]     NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecords_ValidApiKeyButNoData_ReturnsEmptyList [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="SAMJID" outcome="Error" timestamp="2025-11-26T20:24:52.3016748+05:30">
+        <Text>[xUnit.net 00:00:03.07]     NftApi.Tests.Controllers.SearchControllerTests.SearchFinancialRecords_ValidName_ReturnsOpenRecords [FAIL]</Text>
+      </RunInfo>
+    </RunInfos>
+  </ResultSummary>
+</TestRun>

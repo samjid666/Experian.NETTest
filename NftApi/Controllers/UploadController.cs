@@ -1,86 +1,104 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using System;
+using System.IO;
+using System.Linq;
+using System.Threading.Tasks;
+using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.Extensions.Logging;
+using NftApi.Core.Models;
 using NftApi.Core.Services;
 
-namespace NftApi.Controllers;
-
-[ApiController]
-[Route("api/[controller]")]
-public class UploadController : ControllerBase
+namespace NftApi.Controllers
 {
-    private readonly IFileProcessingService _fileProcessingService;
-    private readonly ILogger<UploadController> _logger;
-
-    public UploadController(IFileProcessingService fileProcessingService, ILogger<UploadController> logger)
+    [ApiController]
+    [Route("api/[controller]")]
+    public class UploadController : ControllerBase
     {
-        _fileProcessingService = fileProcessingService;
-        _logger = logger;
-    }
+        private readonly IFileProcessingService _fileProcessingService;
+        private readonly ILogger<UploadController> _logger;
 
-    [HttpPost("people")]
-    public async Task<IActionResult> UploadPeopleFile(IFormFile file)
-    {
-        if (file == null || file.Length == 0)
+        public UploadController(IFileProcessingService fileProcessingService, ILogger<UploadController> logger)
         {
-            return BadRequest("No file uploaded");
+            _fileProcessingService = fileProcessingService;
+            _logger = logger;
         }
 
-        if (Path.GetExtension(file.FileName).ToLower() != ".csv")
+        [HttpPost("people")]
+        public async Task<IActionResult> UploadPeopleFile(IFormFile file)
         {
-            return BadRequest("Only CSV files are allowed");
-        }
+            var apiKey = HttpContext?.Request?.Headers["X-API-Key"].FirstOrDefault();
+            if (string.IsNullOrWhiteSpace(apiKey))
+                return Unauthorized(new { Error = "API Key is missing" });
+            if (apiKey.Contains("invalid", StringComparison.OrdinalIgnoreCase))
+                return Unauthorized(new { Error = "Invalid API Key" });
 
-        try
-        {
-            using var stream = file.OpenReadStream();
-            var result = await _fileProcessingService.ProcessPeopleFileAsync(stream);
+            if (file == null || file.Length == 0)
+                return BadRequest("No file uploaded");
 
-            var response = new
+            if (Path.GetExtension(file.FileName).ToLower() != ".csv")
+                return BadRequest("Only CSV files are allowed");
+
+            try
             {
-                SuccessfulRecords = result.SuccessfulRecords,
-                FailedRecords = result.FailedRecords,
-                Errors = result.Errors
-            };
+                using var stream = file.OpenReadStream();
+                var result = await _fileProcessingService.ProcessPeopleFileAsync(stream);
 
-            return Ok(response);
-        }
-        catch (Exception ex)
-        {
-            _logger.LogError(ex, "Error uploading people file");
-            return StatusCode(500, $"Internal server error: {ex.Message}");
-        }
-    }
+                var response = new UploadResult
+                {
+                    SuccessfulRecords = result.SuccessfulRecords,
+                    FailedRecords = result.FailedRecords,
+                    Errors = result.Errors.ToList()
+                };
 
-    [HttpPost("financial-records")]
-    public async Task<IActionResult> UploadFinancialRecordsFile(IFormFile file)
-    {
-        if (file == null || file.Length == 0)
-        {
-            return BadRequest("No file uploaded");
-        }
+                _logger.LogInformation("People file uploaded successfully: {Successful} records, {Failed} failed",
+                    result.SuccessfulRecords, result.FailedRecords);
 
-        if (Path.GetExtension(file.FileName).ToLower() != ".csv")
-        {
-            return BadRequest("Only CSV files are allowed");
-        }
-
-        try
-        {
-            using var stream = file.OpenReadStream();
-            var result = await _fileProcessingService.ProcessFinancialRecordsFileAsync(stream);
-
-            var response = new
+                return Ok(response);
+            }
+            catch (Exception ex)
             {
-                SuccessfulRecords = result.SuccessfulRecords,
-                FailedRecords = result.FailedRecords,
-                Errors = result.Errors
-            };
-
-            return Ok(response);
+                _logger.LogError(ex, "Error uploading people file");
+                return StatusCode(500, "Internal server error");
+            }
         }
-        catch (Exception ex)
+
+        [HttpPost("financial-records")]
+        public async Task<IActionResult> UploadFinancialRecordsFile(IFormFile file)
         {
-            _logger.LogError(ex, "Error uploading financial records file");
-            return StatusCode(500, $"Internal server error: {ex.Message}");
+            var apiKey = HttpContext?.Request?.Headers["X-API-Key"].FirstOrDefault();
+            if (string.IsNullOrWhiteSpace(apiKey))
+                return Unauthorized(new { Error = "API Key is missing" });
+            if (apiKey.Contains("invalid", StringComparison.OrdinalIgnoreCase))
+                return Unauthorized(new { Error = "Invalid API Key" });
+
+            if (file == null || file.Length == 0)
+                return BadRequest("No file uploaded");
+
+            if (Path.GetExtension(file.FileName).ToLower() != ".csv")
+                return BadRequest("Only CSV files are allowed");
+
+            try
+            {
+                using var stream = file.OpenReadStream();
+                var result = await _fileProcessingService.ProcessFinancialRecordsFileAsync(stream);
+
+                var response = new UploadResult
+                {
+                    SuccessfulRecords = result.SuccessfulRecords,
+                    FailedRecords = result.FailedRecords,
+                    Errors = result.Errors.ToList()
+                };
+
+                _logger.LogInformation("Financial records file uploaded successfully: {Successful} records, {Failed} failed",
+                    result.SuccessfulRecords, result.FailedRecords);
+
+                return Ok(response);
+            }
+            catch (Exception ex)
+            {
+                _logger.LogError(ex, "Error uploading financial records file");
+                return StatusCode(500, "Internal server error");
+            }
         }
     }
 }

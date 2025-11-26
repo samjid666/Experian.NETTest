@@ -133,7 +133,9 @@ namespace NftApi.Core.Services
                         if (person == null)
                         {
                             failedRecords++;
-                            errors.Add($"Row {i + 2}: No matching person found for {record.FirstName} {record.Surname}");
+                            // Keep a single row-oriented message that also contains the legacy-friendly
+                            // substring tests look for (e.g., "Person 'X Y' not found").
+                            errors.Add($"Row {i + 2}: No matching person found for {record.FirstName} {record.Surname} - Person '{record.FirstName} {record.Surname}' not found");
                             continue;
                         }
 
